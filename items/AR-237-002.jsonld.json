@@ -1,0 +1,45 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:Book",
+    "schema:CreativeWork",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Boxing Scrapbook",
+  "schema:associatedMedia": [
+    {
+      "@id": "@base:/media/images"
+    }
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/AR-237-002_0001.tif"
+  },
+  "schema:identifier": [
+    "ark:/87293/d3q52fq26",
+    "AR-237",
+    "AR-237-002"
+  ],
+  "schema:license": {
+    "@id": "Placeholder for Rights Statement"
+  },
+  "schema:description": "A scrapbook with a black cover. Includes newspaper clippings. Approx. 17in. x 14in. x 1in.",
+  "schema:datePublished": "1926/1931",
+  "schema:temporal": "1926-1931",
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/837290"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1130432"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:Book",
+    "schema:CreativeWork",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Football Scrapbook (Recruitment)",
+  "schema:associatedMedia": [
+    {
+      "@id": "@base:/media/images"
+    }
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/AR-237-005_0001.tif"
+  },
+  "schema:identifier": [
+    "ark:/87293/d39z90p5p",
+    "AR-237",
+    "AR-237-005"
+  ],
+  "schema:license": {
+    "@id": "Placeholder for Rights Statement"
+  },
+  "schema:description": "A scrapbook with a tan cover and a gold and blue \"University of California, Davis\" seal. Includes primarily newspaper and magazine articles promoting UC Davis. Used to recruit students to the school and football program, not about football. Approx. 12in. x 11.75in. x 1.75in.",
+  "schema:datePublished": "1974/1984",
+  "schema:temporal": "1974-1984",
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/931362"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/931446"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1130432"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/867925"
+    }
+  ]
+}

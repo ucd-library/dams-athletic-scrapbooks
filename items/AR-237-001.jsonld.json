@@ -1,0 +1,66 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:Book",
+    "schema:CreativeWork",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "All Sports Athletic Log: '22-'24 Clips",
+  "schema:associatedMedia": [
+    {
+      "@id": "@base:/media/images"
+    }
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/AR-237-001_0001.tif"
+  },
+  "schema:identifier": [
+    "ark:/87293/d3tx35h7h",
+    "AR-237",
+    "AR-237-001"
+  ],
+  "schema:license": {
+    "@id": "Placeholder for Rights Statement"
+  },
+  "schema:description": "A scrapbook with a black cover. Includes newspaper clippings. Approx. 11.25in. x 9.5in. x 1in. 62 pages total (see notes).",
+  "schema:datePublished": "1922/1924",
+  "schema:temporal": "1922-1924",
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/931362"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/931446"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1147615"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/827904"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/828040"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1181580"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/837290"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1130432"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/867925"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:Book",
+    "schema:CreativeWork",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Women's Basketball Scrapbook 1982-83",
+  "schema:associatedMedia": [
+    {
+      "@id": "@base:/media/images"
+    }
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/AR-237-014_0001.tif"
+  },
+  "schema:identifier": [
+    "ark:/87293/d3901zs6d",
+    "AR-237",
+    "AR-237-014"
+  ],
+  "schema:license": {
+    "@id": "Placeholder for Rights Statement"
+  },
+  "schema:description": "A scrapbook with a red cover. Approx. 11.5in. x 11in x 1.5in. Includes photographs and text. Text is primarily newspaper clippings. 88 pages total (front and back+covers).",
+  "schema:datePublished": "1982/1983",
+  "schema:temporal": "1982-1983",
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/1130432"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/828203"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/867925"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1737602"
+    }
+  ]
+}

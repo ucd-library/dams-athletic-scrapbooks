@@ -1,0 +1,88 @@
+[
+  {
+    "@id": "",
+    "@context": {
+      "ucdlib": "http://digital.ucdavis.edu/schema#"
+    },
+    "@type": [
+      "ucdlib:LabelService",
+      "ucdlib:Service"
+    ]
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1124150",
+    "http://schema.org/name": "Softball"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1130432",
+    "http://schema.org/name": "Sports"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1140320",
+    "http://schema.org/name": "Swim teams"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1141088",
+    "http://schema.org/name": "Synchronized swimming"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1147615",
+    "http://schema.org/name": "Tennis"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1168896",
+    "http://schema.org/name": "Volleyball"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1181580",
+    "http://schema.org/name": "Wrestling"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1737602",
+    "http://schema.org/name": "College sports for women"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/812106",
+    "http://schema.org/name": "Aquatic sports"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/813043",
+    "http://schema.org/name": "Archery"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/825335",
+    "http://schema.org/name": "Badminton (Game)"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/827904",
+    "http://schema.org/name": "Baseball"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/828040",
+    "http://schema.org/name": "Baseball teams"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/828203",
+    "http://schema.org/name": "Basketball"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/837290",
+    "http://schema.org/name": "Boxing"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/867925",
+    "http://schema.org/name": "College sports"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/931362",
+    "http://schema.org/name": "Football"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/931446",
+    "http://schema.org/name": "Football teams"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/958540",
+    "http://schema.org/name": "Hockey"
+  }
+]

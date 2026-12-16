@@ -1,0 +1,43 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:Collection",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "ucdlib:hasLabel": {
+    "@id": "@base:/labels"
+  },
+  "schema:name": "UC Davis Athletic Scrapbooks",
+  "schema:description": "This collection includes scrapbooks from 1922 through 1983, and documents men’s and women’s collegiate sports at UC Davis. Their contents include newspaper clippings, photographs, brochures, and correspondence. A bulk of the scrapbooks focus on the UC Davis football team and the UC Davis women’s basketball team, with the inclusion of additional sports such as boxing, baseball, wrestling, and swimming. The scrapbooks’ creators are unknown, but can presumably be attributed to each item’s affiliated sports team(s).",
+  "schema:identifier": [
+    "AR-237",
+    "ark:/87293/d3zp3wb2c"
+  ],
+  "schema:license": {
+    "@id": "Placeholder for Rights Statement"
+  },
+  "schema:publisher": [
+    {
+      "@id": "http://id.loc.gov/authorities/names/no2008108707",
+      "schema:name": "UC Davis, Archives and Special Collections"
+    }
+  ],
+  "schema:sdLicense": {
+    "@id": "Placeholder for Rights Statement"
+  },
+  "schema:sdPublisher": [
+    {
+      "@id": "http://id.loc.gov/authorities/names/no2008108707",
+      "schema:name": "UC Davis, Archives and Special Collections"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Whitelist: ignore everything, then allow only the JSON-LD and docs. TIFFs, .DS_Store etc. stay out.
+*
+!.gitignore
+!LICENSE
+!*/
+!*.jsonld.json
+!*.md

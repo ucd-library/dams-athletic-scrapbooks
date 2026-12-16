@@ -1,0 +1,45 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:Book",
+    "schema:CreativeWork",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Team Aggie Fundraiser Scrapbook",
+  "schema:associatedMedia": [
+    {
+      "@id": "@base:/media/images"
+    }
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/AR-237-008_0001.tif"
+  },
+  "schema:identifier": [
+    "ark:/87293/d32f7k261",
+    "AR-237",
+    "AR-237-008"
+  ],
+  "schema:license": {
+    "@id": "Placeholder for Rights Statement"
+  },
+  "schema:description": "A scrapbook with a dark blue cover and a \"TEAM AGGIE\" sticker on the front cover. Approx. 13in x 13.5in x 1in. Includes photographs and text. 20 pages total (front and back+covers).",
+  "schema:datePublished": "1993",
+  "schema:temporal": "1993",
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/1130432"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/867925"
+    }
+  ]
+}

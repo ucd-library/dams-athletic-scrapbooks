@@ -1,0 +1,66 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:Book",
+    "schema:CreativeWork",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Women's Athletic Association Scrapbook 1962-63",
+  "schema:associatedMedia": [
+    {
+      "@id": "@base:/media/images"
+    }
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/AR-237-011_0001.tif"
+  },
+  "schema:identifier": [
+    "ark:/87293/d3p55dt3f",
+    "AR-237",
+    "AR-237-011"
+  ],
+  "schema:license": {
+    "@id": "Placeholder for Rights Statement"
+  },
+  "schema:description": "A scrapbook with a blue cover with the words \"University of California Davis Campus\" on the front cover. Includes photographs, programs, and other text about badminton, hockey, basketball, volleyball, etc. . Approx. 13in x 12.5in  x 1.75in.",
+  "schema:datePublished": "1962/1963",
+  "schema:temporal": "1962-1963",
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/825335"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/958540"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/828203"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1168896"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1140320"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1130432"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/867925"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1737602"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1124150"
+    }
+  ]
+}
